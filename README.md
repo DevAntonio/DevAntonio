@@ -5,7 +5,7 @@
   <br><br>
 
   <!-- Nome -->
-  <h1>Antonio José</h1>
+
 
   <!-- Descrição -->
   <h3>Desenvolvedor de Software (Frontend & Backend)</h3>
